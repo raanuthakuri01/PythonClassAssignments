@@ -14,3 +14,4 @@ print(f"ProductQuantity is:{ProductQuantity}"),
 print(f"ProductPrice is:{ProductPrice}"),
 print(f"VatAmount is:{VatAmount}"),
 print(f"GrandTotal is:{GrandTotal}")
+
